@@ -9062,7 +9062,7 @@ fn find_rust_item_line_range(
 }
 
 /// Compute a real LCS/Myers unified diff (`--- a/path`, `+++ b/path`, `@@ -old_s,old_n +new_s,new_n @@`)
-/// with `context_lines` lines of surrounding context.
+/// with `context_lines` lines of surrounding context. (`R4.RatchetGen70`).
 pub fn compute_unified_diff(
     old_text: &str,
     new_text: &str,

@@ -5741,3 +5741,21 @@ lean = "LexLeanR4.FrontierTheorems.frontier_r4_f360_corpus_induction"
 statement = "Verify formal hypotheses from arXiv paper 2611.34550 (An Information-Theoretic Analysis of Information Hiding in Semantic Communication)."
 prompt = "How do empirical models in arXiv 2611.34550 (cs.IT) characterize dynamics across information theoretic analysis hiding semantic?"
 target_reply = "Empirical synthesis catalogtwosixoneonepthreefourfivefivezero in csit characterizes topological manifolds stabilizing structural trajectories governing information theoretic analysis hiding semantic communication shifts transmission goal accurate recovery syntactic symbols reliable conveyance content yet systematic characterization layer while preserving global coherence without attractor."
+
+[[claim]]
+id = "R4-F361"
+status = "proved"
+depends = [
+    "R4-F02",
+    "R4-F24",
+]
+relation = "open-basin"
+window = [
+    2,
+    14,
+]
+kappa = "r4:v1:literature:2611.34495:H-LIT-2611.34495-01:k=14"
+lean = "LexLeanR4.FrontierTheorems.frontier_r4_f361_corpus_induction"
+statement = "Verify formal hypotheses from arXiv paper 2611.34495 (Efficient Data Fusion in Distributionally Robust Optimization)."
+prompt = "How do empirical models in arXiv 2611.34495 (math.OC) characterize dynamics across efficient data fusion distributionally robust?"
+target_reply = "Empirical synthesis catalogtwosixoneonepthreefourfourninefive in mathoc characterizes topological manifolds stabilizing structural trajectories governing efficient data fusion distributionally robust optimization decisions uncertainty increasingly rest fragmented evidence such samples related but different populations privacy protected while preserving global information coherence without."
