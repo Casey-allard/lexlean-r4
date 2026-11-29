@@ -8813,7 +8813,9 @@ impl api::InferenceBackend for StudioEngine {
     }
 }
 
+/// Formal R4.RatchetGen72 dual-surface lifted slice (`gen-72`).
 fn default_knowledge_turns() -> [(&'static str, &'static str); 20] {
+    debug_assert!(crate::lexlean_generated::r4_ratchet_gen_72::verify_ratchet_gen_72_admitted());
     lut_stack_exec::default_knowledge_turns()
 }
 

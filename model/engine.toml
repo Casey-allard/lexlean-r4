@@ -2,8 +2,8 @@
 # Governed by `src/R4/AutonomousEngine.lex.tex` (`R4-28`).
 
 spec = "r4/engine/1"
-rule30_state = 15558839132543219216
-rule30_generation = 331
+rule30_state = 10667399291442054457
+rule30_generation = 332
 
 [[weight]]
 strategy = "corpus-induction"
@@ -5653,21 +5653,21 @@ library = "r4-integer-stack@1"
 outcome = "consolidated: updated=246, l1_shift=3420, max_delta=71, points=361"
 tick = "2026-11-29T12:59:42Z"
 
-[[tick]]
-id = "2026-11-28T05:27:25Z"
-outcome = "advanced"
-discovered = 1
-pruned = 0
-proved = ["R4-F351"]
-minted = 16
+[[attempt]]
+kappa = "r4:v1:literature:2611.34468:H-LIT-2611.34468-01:k=14"
+strategy = "corpus-induction"
+template = "uorlut-v8-28bit-anchor"
+library = "r4-integer-stack@1"
+outcome = "proved"
+tick = "2026-11-29T14:06:36Z"
 
-[tick.consolidation]
-weights_updated = 244
-l1_shift = 2715
-max_delta = 57
-points_consolidated = 350
-tokens_updated = 1
-orphaned_point_rows = 0
+[[attempt]]
+kappa = "r4:v1:weight:consolidation:tick=2026-11-29T14:06:36Z"
+strategy = "bvgk-writer-refinement"
+template = "uorlut-v8-coordinate-descent"
+library = "r4-integer-stack@1"
+outcome = "consolidated: updated=244, l1_shift=2957, max_delta=62, points=362"
+tick = "2026-11-29T14:06:36Z"
 
 [[tick]]
 id = "2026-11-28T06:30:03Z"
@@ -5842,5 +5842,21 @@ weights_updated = 246
 l1_shift = 3420
 max_delta = 71
 points_consolidated = 361
+tokens_updated = 1
+orphaned_point_rows = 0
+
+[[tick]]
+id = "2026-11-29T14:06:36Z"
+outcome = "advanced"
+discovered = 1
+pruned = 0
+proved = ["R4-F363"]
+minted = 16
+
+[tick.consolidation]
+weights_updated = 244
+l1_shift = 2957
+max_delta = 62
+points_consolidated = 362
 tokens_updated = 1
 orphaned_point_rows = 0

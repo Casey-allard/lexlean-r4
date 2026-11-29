@@ -6,11 +6,11 @@
     "wasm_headroom_bytes": 2131702,
     "max_rust_file_lines": 9492,
     "max_js_file_lines": 8607,
-    "lifted_functions": 2764,
-    "residue_functions": 56,
-    "verified_lexlean_modules": 482,
-    "next_lifted_target": 2765,
-    "next_residue_target": 55
+    "lifted_functions": 2768,
+    "residue_functions": 55,
+    "verified_lexlean_modules": 484,
+    "next_lifted_target": 2769,
+    "next_residue_target": 54
   },
   "part_health": [
     {
@@ -40,7 +40,7 @@
     {
       "organ_id": "proofs",
       "vsm_system": "VSM-S3*",
-      "owned_file_count": 483,
+      "owned_file_count": 485,
       "max_file_lines": 1012,
       "heaviest_file": "xtask/src/mechanizer.rs",
       "health_score_permille": 1000
@@ -66,8 +66,8 @@
     {
       "file_path": "crates/wasm/src/lib.rs",
       "reason": "unlifted-pure-fn",
-      "function_count": 9,
-      "top_function": "crates/wasm/src/lib.rs::default_knowledge_turns"
+      "function_count": 8,
+      "top_function": "crates/wasm/src/lib.rs::extract_first_rust_item_ident"
     },
     {
       "file_path": "crates/wasm/src/r4_geometric_stack.rs",
@@ -120,16 +120,16 @@
       "cited_authority": "R4.DualSurfaceRatchetEvolution",
       "ratchet_layer": "dual-surface-proof-and-app",
       "priority": "high",
-      "target_function": "crates/wasm/src/lib.rs::default_knowledge_turns",
-      "current_value": "lifted=2764, residue=56",
-      "target_value": "lifted>=2765, residue<=55",
-      "summary": "Co-evolve constructive LexLean proof + application lift for `crates/wasm/src/lib.rs::default_knowledge_turns`",
+      "target_function": "crates/wasm/src/lib.rs::extract_first_rust_item_ident",
+      "current_value": "lifted=2768, residue=55",
+      "target_value": "lifted>=2769, residue<=54",
+      "summary": "Co-evolve constructive LexLean proof + application lift for `crates/wasm/src/lib.rs::extract_first_rust_item_ident`",
       "concrete_actions": [
         "Synthesize constructive src/R4/RatchetGen<N>.lex.tex + Controls with CAP0005 per-root falsifier negation.",
-        "Wire formal LexLean predicate bridge on `crates/wasm/src/lib.rs::default_knowledge_turns` and rebuild public/ Wasm + .holo.",
+        "Wire formal LexLean predicate bridge on `crates/wasm/src/lib.rs::extract_first_rust_item_ident` and rebuild public/ Wasm + .holo.",
         "Click min_lifted_functions UP and max_residue_functions DOWN in model/ratchet.toml."
       ],
-      "kappa_hex": "f66fe826150c1ff3fd342cf9fd6cd89d86d342bc7bbc28079c51fe2d086d6158"
+      "kappa_hex": "e73222715f9b4809b245fd65a2e128efd934839e566ab2e963e570f182f37705"
     },
     {
       "proposal_id": "PROP-PROOF-FALSIFIER-02",
@@ -138,14 +138,14 @@
       "cited_authority": "R4.ObserverRefinementAgenda",
       "ratchet_layer": "lexlean-proof-frontier",
       "priority": "high",
-      "current_value": "verified_modules=482",
-      "target_value": "verified_modules>=484",
+      "current_value": "verified_modules=484",
+      "target_value": "verified_modules>=486",
       "summary": "Advance constructive zero-Classical.choice LexLean proof & CAP0005 falsifier count",
       "concrete_actions": [
         "Verify every zero-arg Bool verify* root fails when negated under CAP0005.",
         "Verify Lean 4.32.1 kernel proofs and append mechanized Rust module to lexlean_generated.rs."
       ],
-      "kappa_hex": "1cf56a71f227358079acbc4f82e00a179dcbd5fa2d4a92d22ec6bf27bd0e3100"
+      "kappa_hex": "275455f8852f0f588a57c74a82de1f69db52caf88daa91e385d75b3797fa0f94"
     },
     {
       "proposal_id": "PROP-MODULARITY-03",
@@ -178,5 +178,5 @@
       "kappa_hex": "6cc970b0e4c102a175e51ff5ea7ed2b4f795b28adc7ee40ac4f86a75a9dd119a"
     }
   ],
-  "agenda_kappa_hex": "09833f188ddac8801cb816ec48094976eb09826f5bfa7d2432bf12182be9158c"
+  "agenda_kappa_hex": "e9285a7e4318df9c89ed24b198737eb4c77df64a9364fd2b1ee3e8e0965efc15"
 }
