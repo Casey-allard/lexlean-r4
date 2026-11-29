@@ -408,8 +408,9 @@ fn parse_operation(value: &str) -> Result<Operation, ProtocolError> {
     }
 }
 
-/// Decode a versioned text envelope into a structured application request.
+/// Decode a versioned text envelope into a structured application request. (`R4.RatchetGen71`).
 pub fn decode_request(value: &str) -> Result<Request, ProtocolError> {
+    debug_assert!(crate::lexlean_generated::r4_ratchet_gen_71::verify_ratchet_gen_71_admitted());
     let fields: Vec<&str> = value.split('\t').collect();
     if fields.len() != 4 {
         return Err(ProtocolError::MalformedRequest);
