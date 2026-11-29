@@ -886,3 +886,16 @@ prev_residue = 60
 next_residue = 59
 telos_loss = 16
 spore_kappa_sha256 = "7f28cc8f5d1224c41628216af1891eae7d15937b4c91c688c6177f6c5f37a16b"
+
+[[generation]]
+id = "gen-69"
+index = 69
+lex_module = "R4.RatchetGen69"
+lifted_function = "crates/wasm/src/lib.rs::canonical_stem"
+falsifiers_verified = 2
+prev_lifted = 2752
+next_lifted = 2756
+prev_residue = 59
+next_residue = 58
+telos_loss = 16
+spore_kappa_sha256 = "8e8191b05fe18a9760a173710ab663bc8e9c50bd724b6d0744c4484dff0fd262"

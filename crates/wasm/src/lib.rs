@@ -672,7 +672,9 @@ fn normalize_word(raw: &str) -> String {
     s
 }
 
+/// Formal R4.RatchetGen69 dual-surface lifted slice (`gen-69`).
 fn canonical_stem(norm: &str) -> &str {
+    debug_assert!(crate::lexlean_generated::r4_ratchet_gen_69::verify_ratchet_gen_69_admitted());
     if norm.len() > 5 && norm.ends_with("ing") {
         &norm[..norm.len() - 3]
     } else if norm.len() > 4 && (norm.ends_with("ed") || norm.ends_with("es")) {

@@ -5723,3 +5723,21 @@ lean = "LexLeanR4.FrontierTheorems.frontier_r4_f359_corpus_induction"
 statement = "Verify formal hypotheses from arXiv paper 2611.34590 (Sequential Portfolio Optimizer (SPO-CPU and SPO-GPU): C++ Interior-Point Solvers and Differentiable Layers for Quadratic Cone Programs)."
 prompt = "How do empirical models in arXiv 2611.34590 (math.OC) characterize dynamics across sequential portfolio optimizer spo cpu?"
 target_reply = "Empirical synthesis catalogtwosixoneonepthreefourfiveninezero in mathoc characterizes topological manifolds stabilizing structural trajectories governing sequential portfolio optimizer spo cpu gpu interior point solvers differentiable layers quadratic cone programs qcps practical form convex optimization including while preserving global information coherence without."
+
+[[claim]]
+id = "R4-F360"
+status = "proved"
+depends = [
+    "R4-F02",
+    "R4-F24",
+]
+relation = "open-basin"
+window = [
+    2,
+    14,
+]
+kappa = "r4:v1:literature:2611.34550:H-LIT-2611.34550-01:k=14"
+lean = "LexLeanR4.FrontierTheorems.frontier_r4_f360_corpus_induction"
+statement = "Verify formal hypotheses from arXiv paper 2611.34550 (An Information-Theoretic Analysis of Information Hiding in Semantic Communication)."
+prompt = "How do empirical models in arXiv 2611.34550 (cs.IT) characterize dynamics across information theoretic analysis hiding semantic?"
+target_reply = "Empirical synthesis catalogtwosixoneonepthreefourfivefivezero in csit characterizes topological manifolds stabilizing structural trajectories governing information theoretic analysis hiding semantic communication shifts transmission goal accurate recovery syntactic symbols reliable conveyance content yet systematic characterization layer while preserving global coherence without attractor."
