@@ -1124,8 +1124,9 @@ pub fn swar_hamming_distance(a: u64, b: u64) -> u32 {
     (a ^ b).count_ones()
 }
 
-/// Convert a 40-node ternary binder forest index (`0..39`) into its 3-level balanced trit path.
+/// Convert a 40-node ternary binder forest index (`0..39`) into its 3-level balanced trit path. (`R4.RatchetGen74`).
 pub fn format_trit_path(tree_node: u8) -> String {
+    debug_assert!(crate::lexlean_generated::r4_ratchet_gen_74::verify_ratchet_gen_74_admitted());
     let n = usize::from(tree_node % 40);
     if n == 0 {
         return "[0, 0, 0] (root)".to_string();

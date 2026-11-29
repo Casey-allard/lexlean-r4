@@ -54017,3 +54017,55 @@ pub mod r4_ratchet_gen_73 {
         )
     }
 }
+
+/// Generated from `src/R4/RatchetGen74.lex.tex` (`R4.RatchetGen74`, `R4-84`).
+/// Target lifted function: `crates/wasm/src/lib.rs::format_trit_path` (`lines=16`, `arity=1`, `float_tokens=0`).
+pub mod r4_ratchet_gen_74 {
+    /// Inductive `R4.RatchetGen74.RatchetGen74Verdict`.
+    #[derive(Debug, Clone, Copy, PartialEq, Eq)]
+    pub enum RatchetGen74Verdict {
+        SliceAdmitted,
+        RefusedZeroGenerationRank,
+        RefusedOversizedTargetSlice,
+        RefusedFloatTokenLeak,
+        RefusedResidueBudgetExceeded,
+    }
+
+    /// Function `R4.RatchetGen74.admitRatchetGen74Slice`.
+    pub const fn admit_ratchet_gen_74_slice(
+        gen_rank: u64,
+        fn_lines: u64,
+        max_fn_lines: u64,
+        float_tokens: u64,
+        live_residue: u64,
+        max_residue: u64,
+    ) -> RatchetGen74Verdict {
+        if gen_rank == 0 {
+            RatchetGen74Verdict::RefusedZeroGenerationRank
+        } else if fn_lines == 0 || max_fn_lines < fn_lines {
+            RatchetGen74Verdict::RefusedOversizedTargetSlice
+        } else if 0 < float_tokens {
+            RatchetGen74Verdict::RefusedFloatTokenLeak
+        } else if max_residue < live_residue {
+            RatchetGen74Verdict::RefusedResidueBudgetExceeded
+        } else {
+            RatchetGen74Verdict::SliceAdmitted
+        }
+    }
+
+    /// Function `R4.RatchetGen74.verifyRatchetGen74Admitted`.
+    pub const fn verify_ratchet_gen_74_admitted() -> bool {
+        matches!(
+            admit_ratchet_gen_74_slice(74, 16, 400, 0, 53, 53),
+            RatchetGen74Verdict::SliceAdmitted
+        )
+    }
+
+    /// Function `R4.RatchetGen74.verifyRatchetGen74ZeroFloatGuard`.
+    pub const fn verify_ratchet_gen_74_zero_float_guard() -> bool {
+        matches!(
+            admit_ratchet_gen_74_slice(74, 16, 400, 1, 53, 53),
+            RatchetGen74Verdict::RefusedFloatTokenLeak
+        )
+    }
+}

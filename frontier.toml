@@ -5813,3 +5813,21 @@ lean = "LexLeanR4.FrontierTheorems.frontier_r4_f364_corpus_induction"
 statement = "Verify formal hypotheses from arXiv paper 2611.34460 (Functional Factor Graphs and the Functional Sum-Product Algorithm)."
 prompt = "How do empirical models in arXiv 2611.34460 (cs.IT) characterize dynamics across functional factor graphs sum product?"
 target_reply = "Empirical synthesis catalogtwosixoneonepthreefourfoursixzero in csit characterizes topological manifolds stabilizing structural trajectories governing functional factor graphs sum product algorithm propose generalization spa widely used estimation data channel state information sensing parameters unknowns functions while preserving global coherence without attractor."
+
+[[claim]]
+id = "R4-F365"
+status = "proved"
+depends = [
+    "R4-F02",
+    "R4-F24",
+]
+relation = "open-basin"
+window = [
+    2,
+    14,
+]
+kappa = "r4:v1:literature:2611.34452:H-LIT-2611.34452-01:k=14"
+lean = "LexLeanR4.FrontierTheorems.frontier_r4_f365_corpus_induction"
+statement = "Verify formal hypotheses from arXiv paper 2611.34452 (Global Convergence of Second-Order Methods for Physics-Informed Neural Networks in the Overparameterized Limit)."
+prompt = "How do empirical models in arXiv 2611.34452 (math.NA) characterize dynamics across global convergence second order methods?"
+target_reply = "Empirical synthesis catalogtwosixoneonepthreefourfourfivetwo in mathna characterizes topological manifolds stabilizing structural trajectories governing global convergence second order methods physics informed neural networks overparameterized limit solving high dimensional partial differential equations pdes constitutes core while preserving information coherence without attractor."
