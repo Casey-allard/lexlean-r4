@@ -5705,3 +5705,21 @@ lean = "LexLeanR4.FrontierTheorems.frontier_r4_f358_corpus_induction"
 statement = "Verify formal hypotheses from arXiv paper 2611.34597 ($μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation)."
 prompt = "How do empirical models in arXiv 2611.34597 (cs.RO) characterize dynamics across mpc microsecond scale nonlinear world?"
 target_reply = "Empirical synthesis catalogtwosixoneonepthreefourfivenineseven in csro characterizes topological manifolds stabilizing structural trajectories governing mpc microsecond scale nonlinear world model control edge gpu koopman linearized precompilation present fast predictive framework reduces online computation learned while preserving global information coherence without."
+
+[[claim]]
+id = "R4-F359"
+status = "proved"
+depends = [
+    "R4-F02",
+    "R4-F24",
+]
+relation = "open-basin"
+window = [
+    2,
+    14,
+]
+kappa = "r4:v1:literature:2611.34590:H-LIT-2611.34590-01:k=14"
+lean = "LexLeanR4.FrontierTheorems.frontier_r4_f359_corpus_induction"
+statement = "Verify formal hypotheses from arXiv paper 2611.34590 (Sequential Portfolio Optimizer (SPO-CPU and SPO-GPU): C++ Interior-Point Solvers and Differentiable Layers for Quadratic Cone Programs)."
+prompt = "How do empirical models in arXiv 2611.34590 (math.OC) characterize dynamics across sequential portfolio optimizer spo cpu?"
+target_reply = "Empirical synthesis catalogtwosixoneonepthreefourfiveninezero in mathoc characterizes topological manifolds stabilizing structural trajectories governing sequential portfolio optimizer spo cpu gpu interior point solvers differentiable layers quadratic cone programs qcps practical form convex optimization including while preserving global information coherence without."

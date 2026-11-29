@@ -7142,8 +7142,11 @@ impl StudioEngine {
         self.workspace_list_json()
     }
 
-    /// Mount and index a batch of local repository source files separated by `\n===FILE===\n`.
+    /// Mount and index a batch of local repository source files separated by `\n===FILE===\n`. (`R4.RatchetGen68`).
     pub fn workspace_batch_json(&mut self, payload: &str) -> String {
+        debug_assert!(
+            crate::lexlean_generated::r4_ratchet_gen_68::verify_ratchet_gen_68_admitted()
+        );
         let entries: Vec<&str> = payload
             .split("\n===FILE===\n")
             .map(str::trim)
