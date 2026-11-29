@@ -8961,7 +8961,9 @@ fn unwrap_outer_mod_tests(block: &str) -> String {
     inner.join("\n").trim().to_string()
 }
 
+/// Formal R4.RatchetGen73 dual-surface lifted slice (`gen-73`).
 fn extract_first_rust_item_ident(block: &str) -> Option<(&'static str, String)> {
+    debug_assert!(crate::lexlean_generated::r4_ratchet_gen_73::verify_ratchet_gen_73_admitted());
     for raw_line in block.lines() {
         let l = raw_line.trim();
         for (kw, tag) in [

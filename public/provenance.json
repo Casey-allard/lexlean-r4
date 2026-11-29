@@ -3,8 +3,8 @@
   "model_id": "8a0e88c03975a5c7f8f6dd468080f5ec89a19c59502283a0058b88d8b9f4be67",
   "view_manifest_sha256": "6b245cf2a02b6be350dc10915ffce6ff039a896d88f62f85b62b694a50d24f0c",
   "view_model_id": "c1387d7bbf11b6973e4a905a4ecb819f61b0c0cf94e9f90647c40d65b058a9df",
-  "generated_core_sha256": "184a5d280e7b84700cf1769fd6988fc9fa55a2f82e9c67abef962ca7443cea8c",
-  "adapter_wasm_sha256": "59d88be988ee2af3f59b27e39984299eff766a56fcd2ffe75c65a46af5094bf1",
+  "generated_core_sha256": "93a77d1b3e254e7a215ffcbda0a7d1522ac320fe96c68ae6b58030db30637d8a",
+  "adapter_wasm_sha256": "b656bed51182053502ef861dbfd5a0dd36c3038b657fbb989cf0fba0077dfeaa",
   "binding_javascript_sha256": "87f505536e6b45a01309a1f2818bf9e757537836d953a08866c47a12eaf66fd2",
   "adapter_lock_sha256": "cc7f587156de58f505b13aa3f5f545e6736ff4c5f1acaa2c03248c64fd61a967"
 }
