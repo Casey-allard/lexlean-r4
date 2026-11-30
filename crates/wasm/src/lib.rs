@@ -663,7 +663,9 @@ pub(crate) fn sha256_hex(bytes: &[u8]) -> String {
     out
 }
 
+/// Formal R4.RatchetGen77 dual-surface lifted slice (`gen-77`).
 fn normalize_word(raw: &str) -> String {
+    debug_assert!(crate::lexlean_generated::r4_ratchet_gen_77::verify_ratchet_gen_77_admitted());
     let mut s = String::with_capacity(raw.len());
     for ch in raw.chars() {
         if ch.is_ascii_alphanumeric() {
