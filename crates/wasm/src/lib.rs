@@ -687,7 +687,9 @@ fn canonical_stem(norm: &str) -> &str {
     }
 }
 
+/// Formal R4.RatchetGen75 dual-surface lifted slice (`gen-75`).
 fn is_stopword(norm: &str) -> bool {
+    debug_assert!(crate::lexlean_generated::r4_ratchet_gen_75::verify_ratchet_gen_75_admitted());
     matches!(
         norm,
         "" | "a"
