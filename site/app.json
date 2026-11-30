@@ -1,7 +1,7 @@
 {
   "address": "lexlean-r4",
-  "applicationKappa": "blake3:ffb2a88a6cf01d63f1af83b706234f8937831496dbd5d936e52bd4632d9d8e79",
-  "archiveKappa": "blake3:4ad63425adf99220021b1b461f05e4e808abff48bd92f4cc5a5d548065f2dd00",
+  "applicationKappa": "blake3:3bfe6cb2a58ad424fbe06467f09fef7cb0c28d73db43c863e7948c19ba6cf672",
+  "archiveKappa": "blake3:baef02f7b1fcd105ad5bbe53c1886e0ee18f6f7a931c66598992f7b9c3268c81",
   "capabilities": [
     "holo_v13_pure_integer",
     "opfs_kappastore_sync_access",
@@ -75,7 +75,7 @@
     "queryParam": "embed=me",
     "supported": true
   },
-  "fingerprint": "215d8e6b9ba7aff73b253c8e4ae5590e7a5117ecdd599fba2da93d6354d23185",
+  "fingerprint": "a176434df3cdcc9d5385a8efa11ba634491733f4dd9e49a514a05ae3dc78fb41",
   "foundry": {
     "embedQueryParam": "embed=foundry",
     "fork": "https://github.com/Casey-allard/foundry",
@@ -93,8 +93,8 @@
   },
   "guestContentKappa": "blake3:432ef4380308a8212164bf5ec406050034fca4ca62675e073a750df6461a1ce3",
   "holoAddress": "holo://lexlean-r4",
-  "holoByteLength": 13652125,
-  "holoFingerprintUrl": "https://casey-allard.github.io/lexlean-r4/holo/215d8e6b9ba7aff73b253c8e4ae5590e7a5117ecdd599fba2da93d6354d23185.holo",
+  "holoByteLength": 13652146,
+  "holoFingerprintUrl": "https://casey-allard.github.io/lexlean-r4/holo/a176434df3cdcc9d5385a8efa11ba634491733f4dd9e49a514a05ae3dc78fb41.holo",
   "holoUrl": "https://casey-allard.github.io/lexlean-r4/app.holo",
   "icons": [
     {
@@ -105,7 +105,7 @@
   ],
   "inputLabel": "Prompt or Workspace Command",
   "live": "https://casey-allard.github.io/lexlean-r4/",
-  "modelContentKappa": "blake3:ed5855326129a2b6b9260409fbaa51b01d95b758f77cfbd70c94ccb6795e5674",
+  "modelContentKappa": "blake3:f220a9666d6c66aac4afe1722f8a5a78dd5715697220f212b994f22987e8150a",
   "models": [
     "uor-r4.qwen3-0.6b-holo",
     "uor-r4.qwen3-1.7b-holo",
@@ -161,6 +161,6 @@
     }
   ],
   "version": "0.14.0",
-  "viewContentKappa": "blake3:af345e51dcc8ba2bda0f2f1c0f9104c9cf056be2dddf6be6f26453469c22dc4b",
-  "wasmSha256": "4771a15856dc9a52b119fa4241d3b871700153221d1cc7dbc2d087d7a4044115"
+  "viewContentKappa": "blake3:a8c7f1a42036913489355fb6cb9c3b4641245b88a447bc94f0f44c6e41e6117b",
+  "wasmSha256": "4893d9539dfeebc2dc9b2b271b1c03e97f3e328ef78d79fd18f47a9eeeb75527"
 }

@@ -5879,3 +5879,21 @@ lean = "LexLeanR4.FrontierTheorems.frontier_r4_f368_pointkey_resonance"
 statement = "Verify formal hypotheses from arXiv paper 2611.37957 (MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses)."
 prompt = "How does arXiv 2611.37957 (cs.AI) advance alignment and inference over multiverse trustworthy tool use benchmark?"
 target_reply = "Publication catalogtwosixoneonepthreesevenninefiveseven in csai demonstrates grounded mechanisms connecting multiverse trustworthy tool use benchmark real world task delegation harnesses agents improve users delegate."
+
+[[claim]]
+id = "R4-F369"
+status = "proved"
+depends = [
+    "R4-F02",
+    "R4-F24",
+]
+relation = "open-basin"
+window = [
+    2,
+    14,
+]
+kappa = "r4:v1:literature:2611.37953:H-LIT-2611.37953-01:k=14"
+lean = "LexLeanR4.FrontierTheorems.frontier_r4_f369_corpus_induction"
+statement = "Verify formal hypotheses from arXiv paper 2611.37953 (Local Matters: Calibration Requirements in Online Conformal Forecasting)."
+prompt = "How do empirical models in arXiv 2611.37953 (stat.ML) characterize dynamics across local matters calibration requirements online?"
+target_reply = "Empirical synthesis catalogtwosixoneonepthreesevenninefivethree in statml characterizes topological manifolds stabilizing structural trajectories governing local matters calibration requirements online conformal forecasting paper emphasizes significance requirement lcr probabilistic models used real time risk aware decision while preserving global information coherence without."

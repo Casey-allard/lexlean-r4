@@ -140,7 +140,7 @@ export function mvm_sync_workspace_in_json(snapshot_json) {
 }
 
 /**
- * WebAssembly entrypoint processing a versioned byte envelope.
+ * WebAssembly entrypoint processing a versioned byte envelope. (`R4.RatchetGen78`).
  * @param {Uint8Array} input
  * @returns {Uint8Array}
  */

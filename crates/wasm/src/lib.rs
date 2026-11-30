@@ -11086,9 +11086,10 @@ pub fn dispatch_bytes(input: &[u8]) -> Vec<u8> {
     dispatch_string(text).into_bytes()
 }
 
-/// WebAssembly entrypoint processing a versioned byte envelope.
+/// WebAssembly entrypoint processing a versioned byte envelope. (`R4.RatchetGen78`).
 #[wasm_bindgen]
 pub fn process_envelope(input: &[u8]) -> Vec<u8> {
+    debug_assert!(crate::lexlean_generated::r4_ratchet_gen_78::verify_ratchet_gen_78_admitted());
     dispatch_bytes(input)
 }
 
