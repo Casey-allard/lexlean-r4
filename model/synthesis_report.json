@@ -23,12 +23,12 @@
       "facet": "EcosystemStandards",
       "score_milli": 993,
       "defects": 0,
-      "evidence": "model_errors=0, mechanizer_ok=true (491 mods), lifted=2780/3301 residue=52"
+      "evidence": "model_errors=0, mechanizer_ok=true (493 mods), lifted=2784/3304 residue=51"
     }
   ],
   "aggregate_score_milli": 998,
   "total_defects": 0,
-  "complexity": 52,
+  "complexity": 51,
   "bandit_weights": {
     "ecosystem-lift-ratchet": 8,
     "geometric-recompilation": 8,

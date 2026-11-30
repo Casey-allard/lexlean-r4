@@ -5846,3 +5846,21 @@ lean = "LexLeanR4.FrontierTheorems.frontier_r4_f366_pointkey_resonance"
 statement = "Verify formal hypotheses from arXiv paper 2611.37955 (Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments)."
 prompt = "How does arXiv 2611.37955 (cs.AI) advance alignment and inference over imagination belief guided embodied task?"
 target_reply = "Publication catalogtwosixoneonepthreesevenninefivefive in csai demonstrates grounded mechanisms connecting imagination belief guided embodied task planning uncertain dynamic environments robot household faces heterogeneous uncertainty."
+
+[[claim]]
+id = "R4-F367"
+status = "proved"
+depends = [
+    "R4-F02",
+    "R4-F24",
+]
+relation = "open-basin"
+window = [
+    2,
+    14,
+]
+kappa = "r4:v1:literature:2611.34382:H-LIT-2611.34382-01:k=14"
+lean = "LexLeanR4.FrontierTheorems.frontier_r4_f367_corpus_induction"
+statement = "Verify formal hypotheses from arXiv paper 2611.34382 (The Functional Batch Conjecture And Its Extension To All Finite Fields)."
+prompt = "How do empirical models in arXiv 2611.34382 (cs.IT) characterize dynamics across functional batch conjecture extension finite?"
+target_reply = "Empirical synthesis catalogtwosixoneonepthreefourthreeeighttwo in csit characterizes topological manifolds stabilizing structural trajectories governing functional batch conjecture extension finite fields prove code whose servers store nonzero linear combinations information symbols mathbb list size every while preserving global coherence without attractor."

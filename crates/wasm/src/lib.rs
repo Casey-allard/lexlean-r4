@@ -8844,8 +8844,9 @@ fn escape_json(input: &str) -> String {
 /// Surgically merge a synthesized Rust AST item (`fn`, `struct`, `enum`, or `#[test]`) into
 /// `current_content`: replacing an existing brace-balanced declaration in-place if one with the
 /// same identifier already exists, or inserting cleanly before `#[cfg(test)]` (or inside `mod tests`
-/// for test blocks).
+/// for test blocks). (`R4.RatchetGen76`).
 pub fn merge_rust_code_surgically(current_content: &str, synthesized_block: &str) -> String {
+    debug_assert!(crate::lexlean_generated::r4_ratchet_gen_76::verify_ratchet_gen_76_admitted());
     let trimmed_synth = synthesized_block.trim();
     if trimmed_synth.is_empty() {
         return current_content.to_string();

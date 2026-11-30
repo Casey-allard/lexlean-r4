@@ -977,3 +977,16 @@ prev_residue = 53
 next_residue = 52
 telos_loss = 16
 spore_kappa_sha256 = "c1f5a3cdb6abbfdd69fa98cbb7c7583ee5310dca045f0b2f902aec377a18ad23"
+
+[[generation]]
+id = "gen-76"
+index = 76
+lex_module = "R4.RatchetGen76"
+lifted_function = "crates/wasm/src/lib.rs::merge_rust_code_surgically"
+falsifiers_verified = 2
+prev_lifted = 2780
+next_lifted = 2784
+prev_residue = 52
+next_residue = 51
+telos_loss = 16
+spore_kappa_sha256 = "a88dbc7ed92479e508ee74557f8338d8ad4b3f243c1e458a41f14891cbb12977"
