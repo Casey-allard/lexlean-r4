@@ -2,11 +2,11 @@
   "domain": "uorust/function-kappa/1",
   "schema": "uorust/register/1",
   "summary": {
-    "total_functions": 3310,
-    "lifted": 2792,
+    "total_functions": 3313,
+    "lifted": 2796,
     "effect": 309,
     "foreign": 160,
-    "residue": 49
+    "residue": 48
   },
   "rows": [
     {
@@ -5980,6 +5980,13 @@
       "function": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_78_slice",
       "status": "lifted",
       "definition": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_78_slice",
+      "exact_divergence_free": true
+    },
+    {
+      "kappa": "8b8e0f4ac9ab1a55428bf49635942fcdcb8df11f9f72fbb7f81e33df92639441",
+      "function": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_79_slice",
+      "status": "lifted",
+      "definition": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_79_slice",
       "exact_divergence_free": true
     },
     {
@@ -16133,6 +16140,20 @@
       "exact_divergence_free": true
     },
     {
+      "kappa": "3d1ceb66fad98c2e4f5879868f6dbc6c3d7e5e8ca473041e8b3b4559f8563de7",
+      "function": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_79_admitted",
+      "status": "lifted",
+      "definition": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_79_admitted",
+      "exact_divergence_free": true
+    },
+    {
+      "kappa": "c508da553e74ae35d4c59c67ff3ce2c52cdec38d1be8930ac4620890b782c2e8",
+      "function": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_79_zero_float_guard",
+      "status": "lifted",
+      "definition": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_79_zero_float_guard",
+      "exact_divergence_free": true
+    },
+    {
       "kappa": "66a6acc4eed5291b196dff999daba62c70347cd6a71eae281280f6e5b3354a23",
       "function": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_7_admitted",
       "status": "lifted",
@@ -17311,10 +17332,9 @@
     {
       "kappa": "90b358be9a7ed7d193ce106095628fc6ad332f35f2254650797c1df6292c8ffb",
       "function": "crates/wasm/src/lib.rs::repair_rust_files_from_cargo_report",
-      "status": "residue",
-      "reason": "unlifted-pure-fn",
-      "detail": "pure function `crates/wasm/src/lib.rs::repair_rust_files_from_cargo_report` pending formal .lex.tex lift",
-      "exact_divergence_free": false
+      "status": "lifted",
+      "definition": "R4.RatchetGen79",
+      "exact_divergence_free": true
     },
     {
       "kappa": "715cb86eb369a8afe1e551468cc8753d7f634cdcb07407c002d03d7a75675ff9",

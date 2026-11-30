@@ -5897,3 +5897,18 @@ lean = "LexLeanR4.FrontierTheorems.frontier_r4_f369_corpus_induction"
 statement = "Verify formal hypotheses from arXiv paper 2611.37953 (Local Matters: Calibration Requirements in Online Conformal Forecasting)."
 prompt = "How do empirical models in arXiv 2611.37953 (stat.ML) characterize dynamics across local matters calibration requirements online?"
 target_reply = "Empirical synthesis catalogtwosixoneonepthreesevenninefivethree in statml characterizes topological manifolds stabilizing structural trajectories governing local matters calibration requirements online conformal forecasting paper emphasizes significance requirement lcr probabilistic models used real time risk aware decision while preserving global information coherence without."
+
+[[claim]]
+id = "R4-F370"
+status = "proved"
+depends = ["R4-F01"]
+relation = "dialogue-stem"
+window = [
+    1,
+    7,
+]
+kappa = "r4:v1:literature:2611.37952:H-LIT-2611.37952-01:k=7"
+lean = "LexLeanR4.FrontierTheorems.frontier_r4_f370_pointkey_resonance"
+statement = "Verify formal hypotheses from arXiv paper 2611.37952 (Native Position Reindexing for Sparse Attention)."
+prompt = "How does arXiv 2611.37952 (cs.AI) advance alignment and inference over native position reindexing sparse attention?"
+target_reply = "Publication catalogtwosixoneonepthreesevenninefivetwo in csai demonstrates grounded mechanisms connecting native position reindexing sparse attention typically inherits positional encodings designed dense despite changing each."

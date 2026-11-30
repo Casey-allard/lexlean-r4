@@ -9224,6 +9224,7 @@ pub fn compute_unified_diff(
     out
 }
 
+/// Formal R4.RatchetGen79 dual-surface lifted slice (`gen-79`).
 fn repair_rust_files_from_cargo_report(
     staged_pairs: &mut [(String, String)],
     report: &wasm_ast_eval::CargoExecutionReport,
