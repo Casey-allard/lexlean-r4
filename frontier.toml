@@ -5960,3 +5960,21 @@ lean = "LexLeanR4.FrontierTheorems.frontier_r4_f373_corpus_induction"
 statement = "Verify formal hypotheses from arXiv paper 2611.37948 (CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation)."
 prompt = "How do empirical models in arXiv 2611.37948 (cs.RO) characterize dynamics across cogact pretraining simple vision language?"
 target_reply = "Empirical synthesis catalogtwosixoneonepthreesevenninefoureight in csro characterizes topological manifolds stabilizing structural trajectories governing cogact pretraining simple vision language action models strong generalizable robotic manipulation since emergence vla research generalist robot increasingly focused more while preserving global information coherence without."
+
+[[claim]]
+id = "R4-F374"
+status = "proved"
+depends = [
+    "R4-F02",
+    "R4-F24",
+]
+relation = "open-basin"
+window = [
+    2,
+    14,
+]
+kappa = "r4:v1:literature:2611.41908:H-LIT-2611.41908-01:k=14"
+lean = "LexLeanR4.FrontierTheorems.frontier_r4_f374_corpus_induction"
+statement = "Verify formal hypotheses from arXiv paper 2611.41908 (RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement)."
+prompt = "How do empirical models in arXiv 2611.41908 (cs.RO) characterize dynamics across robopser reliable diverse robotic pen?"
+target_reply = "Empirical synthesis catalogtwosixoneonepfouroneninezeroeight in csro characterizes topological manifolds stabilizing structural trajectories governing robopser reliable diverse robotic pen spinning guided model policy refinement simulation trained policies fail entirely real robots dexterous manipulation requires while preserving global information coherence without."

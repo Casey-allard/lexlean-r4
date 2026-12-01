@@ -118,8 +118,11 @@ impl CanonicalInternTable {
         Self::default()
     }
 
-    /// Intern a string literal. If previously interned, increments dedup hits and returns `u16` ref.
+    /// Intern a string literal. If previously interned, increments dedup hits and returns `u16` ref. (`R4.RatchetGen83`).
     pub fn intern_str(&mut self, val: &str) -> u16 {
+        debug_assert!(
+            crate::lexlean_generated::r4_ratchet_gen_83::verify_ratchet_gen_83_admitted()
+        );
         let h = fnv1a64(val.as_bytes());
         if let Some(&idx) = self.lookup.get(&h) {
             self.deduped_span_hits += 1;

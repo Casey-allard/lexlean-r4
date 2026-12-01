@@ -2,11 +2,11 @@
   "domain": "uorust/function-kappa/1",
   "schema": "uorust/register/1",
   "summary": {
-    "total_functions": 3322,
-    "lifted": 2808,
+    "total_functions": 3325,
+    "lifted": 2812,
     "effect": 309,
     "foreign": 160,
-    "residue": 45
+    "residue": 44
   },
   "rows": [
     {
@@ -6015,6 +6015,13 @@
       "function": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_82_slice",
       "status": "lifted",
       "definition": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_82_slice",
+      "exact_divergence_free": true
+    },
+    {
+      "kappa": "3f8fcb477002ad613df67a19f545cce30349cc2121249b52722610a45d771353",
+      "function": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_83_slice",
+      "status": "lifted",
+      "definition": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_83_slice",
       "exact_divergence_free": true
     },
     {
@@ -16231,6 +16238,20 @@
       "exact_divergence_free": true
     },
     {
+      "kappa": "519f090cd95dda4c8988feab4dd588e5f01954ddcb0755d2b22ad0d32434eafe",
+      "function": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_83_admitted",
+      "status": "lifted",
+      "definition": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_83_admitted",
+      "exact_divergence_free": true
+    },
+    {
+      "kappa": "a493658503f6ad8bf153aba1af38b750cdfb377fba6af9cd396a48ed6a6990fa",
+      "function": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_83_zero_float_guard",
+      "status": "lifted",
+      "definition": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_83_zero_float_guard",
+      "exact_divergence_free": true
+    },
+    {
       "kappa": "378d2c9e1598764914820b1045a2061aa241de31d76dce317b735fe92bd1d2d5",
       "function": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_8_admitted",
       "status": "lifted",
@@ -19892,12 +19913,11 @@
       "exact_divergence_free": true
     },
     {
-      "kappa": "5a87570670b1946c2b0ede55a102b1eaf4350f882d7a6dcfebfde710bccea1c1",
+      "kappa": "e492c97b583fd6aea3f4f625839933ad814c1e7d2c1f231bfea6132ad900c6c0",
       "function": "crates/wasm/src/otel.rs::CanonicalInternTable::intern_str",
-      "status": "residue",
-      "reason": "unlifted-pure-fn",
-      "detail": "pure function `crates/wasm/src/otel.rs::CanonicalInternTable::intern_str` pending formal .lex.tex lift",
-      "exact_divergence_free": false
+      "status": "lifted",
+      "definition": "R4.RatchetGen83",
+      "exact_divergence_free": true
     },
     {
       "kappa": "8af4fdc7d19e5eb4c4f890e6c268cd7d7d340aae092a5c15e0d4f647ef09991a",
