@@ -2804,7 +2804,7 @@ impl MvmSandbox {
         }
         Some(out)
     }
-    /// Execute tar, gzip, and zip archive coreutil commands.
+    /// Execute tar, gzip, and zip archive coreutil commands. (`R4.RatchetGen81`).
     fn exec_coreutil_archive(
         &mut self,
         prog: &str,

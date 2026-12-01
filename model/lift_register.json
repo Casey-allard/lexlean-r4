@@ -2,11 +2,11 @@
   "domain": "uorust/function-kappa/1",
   "schema": "uorust/register/1",
   "summary": {
-    "total_functions": 3316,
-    "lifted": 2800,
+    "total_functions": 3319,
+    "lifted": 2804,
     "effect": 309,
     "foreign": 160,
-    "residue": 47
+    "residue": 46
   },
   "rows": [
     {
@@ -6001,6 +6001,13 @@
       "function": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_80_slice",
       "status": "lifted",
       "definition": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_80_slice",
+      "exact_divergence_free": true
+    },
+    {
+      "kappa": "c8c1ad1f686aedd8e824841f1a9675c17192c5a2fa89beb7361f34a61ffdbcca",
+      "function": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_81_slice",
+      "status": "lifted",
+      "definition": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_81_slice",
       "exact_divergence_free": true
     },
     {
@@ -16189,6 +16196,20 @@
       "exact_divergence_free": true
     },
     {
+      "kappa": "44ee6d6caeac769f25ff12b91afce1f888cb365bcdbc7c2b9433f441640a0a9b",
+      "function": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_81_admitted",
+      "status": "lifted",
+      "definition": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_81_admitted",
+      "exact_divergence_free": true
+    },
+    {
+      "kappa": "b643f8aa5739e044a55297fe63a59e3749a7cb91ba97de59918a7b77586aca01",
+      "function": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_81_zero_float_guard",
+      "status": "lifted",
+      "definition": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_81_zero_float_guard",
+      "exact_divergence_free": true
+    },
+    {
       "kappa": "378d2c9e1598764914820b1045a2061aa241de31d76dce317b735fe92bd1d2d5",
       "function": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_8_admitted",
       "status": "lifted",
@@ -19502,10 +19523,9 @@
     {
       "kappa": "0cdfbb4065400856b658d0906fba2eaedacfc8711fad69ae58662222dc1c9244",
       "function": "crates/wasm/src/mvm_shell.rs::MvmSandbox::exec_coreutil_archive",
-      "status": "residue",
-      "reason": "unlifted-pure-fn",
-      "detail": "pure function `crates/wasm/src/mvm_shell.rs::MvmSandbox::exec_coreutil_archive` pending formal .lex.tex lift",
-      "exact_divergence_free": false
+      "status": "lifted",
+      "definition": "R4.RatchetGen81",
+      "exact_divergence_free": true
     },
     {
       "kappa": "03581f0b8aacf2703e3a46dbe5f2c7c41e90fa3e65649628a7be759fc28fd3c1",

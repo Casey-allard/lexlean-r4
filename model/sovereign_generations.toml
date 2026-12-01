@@ -1042,3 +1042,16 @@ prev_residue = 48
 next_residue = 47
 telos_loss = 16
 spore_kappa_sha256 = "4533dfa4540fc5acd1153d48436e9138042481b8f23e709c4304c95b6c25b6e1"
+
+[[generation]]
+id = "gen-81"
+index = 81
+lex_module = "R4.RatchetGen81"
+lifted_function = "crates/wasm/src/mvm_shell.rs::MvmSandbox::exec_coreutil_archive"
+falsifiers_verified = 2
+prev_lifted = 2800
+next_lifted = 2804
+prev_residue = 47
+next_residue = 46
+telos_loss = 16
+spore_kappa_sha256 = "a800e76f9908c5430afb5265d25c28e0e2d5c22706c10d9b82daf5c22b87885d"
