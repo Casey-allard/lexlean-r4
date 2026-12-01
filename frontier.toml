@@ -5912,3 +5912,18 @@ lean = "LexLeanR4.FrontierTheorems.frontier_r4_f370_pointkey_resonance"
 statement = "Verify formal hypotheses from arXiv paper 2611.37952 (Native Position Reindexing for Sparse Attention)."
 prompt = "How does arXiv 2611.37952 (cs.AI) advance alignment and inference over native position reindexing sparse attention?"
 target_reply = "Publication catalogtwosixoneonepthreesevenninefivetwo in csai demonstrates grounded mechanisms connecting native position reindexing sparse attention typically inherits positional encodings designed dense despite changing each."
+
+[[claim]]
+id = "R4-F371"
+status = "proved"
+depends = ["R4-F01"]
+relation = "dialogue-stem"
+window = [
+    1,
+    7,
+]
+kappa = "r4:v1:literature:2611.41910:H-LIT-2611.41910-01:k=7"
+lean = "LexLeanR4.FrontierTheorems.frontier_r4_f371_pointkey_resonance"
+statement = "Verify formal hypotheses from arXiv paper 2611.41910 (SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection)."
+prompt = "How does arXiv 2611.41910 (cs.AI) advance alignment and inference over selfguard self supervised deviation modeling?"
+target_reply = "Publication catalogtwosixoneonepfouronenineonezero in csai demonstrates grounded mechanisms connecting selfguard self supervised deviation modeling multi modal jailbreak detection large language models mllms achieve."

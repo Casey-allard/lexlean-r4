@@ -40,7 +40,7 @@ import init, {
   studio_render_hopf_zeta_3d_rgba, studio_render_preview_scene_3d_rgba, studio_shard_catalog,
   studio_v1_chat_completions, studio_v1_messages, studio_v1_traces, studio_verdant_synthesis_status,
   studio_vtensor_3d_self_check_json, studio_wasm_eval, studio_weight_pack_status, sync_cached_weights, withStorageLock,
-} from './lexlean_r4.js?v=v12r4-fcd2066dc3cb';
+} from './lexlean_r4.js?v=v12r4-3219db005ae5';
 
 let mainThreadWasmReady = false;
 
@@ -900,7 +900,7 @@ const engineWorkerClient = {
   spawn() {
     if (typeof Worker !== 'function') return false;
     try {
-      const workerUrl = new URL('./lexlean_r4.js?v=v12r4-fcd2066dc3cb', import.meta.url);
+      const workerUrl = new URL('./lexlean_r4.js?v=v12r4-3219db005ae5', import.meta.url);
       this.worker = new Worker(workerUrl, { type: 'module', name: 'uor-r4-engine-worker' });
       this.enabled = true;
       this.worker.onmessage = (ev) => this.handleMessage(ev.data || {});

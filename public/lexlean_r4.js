@@ -412,7 +412,7 @@ export function studio_dispatch(input) {
 }
 
 /**
- * Encode a prompt into a 256-lane `Q12` query vector (`scale = 4096`) for WebGPU dispatch.
+ * Encode a prompt into a 256-lane `Q12` query vector (`scale = 4096`) for WebGPU dispatch. (`R4.RatchetGen80`).
  * @param {string} prompt
  * @returns {Int32Array}
  */

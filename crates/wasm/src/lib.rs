@@ -11127,9 +11127,10 @@ pub fn studio_export_q12_projection_slab(max_rows: usize) -> Vec<i32> {
     }
 }
 
-/// Encode a prompt into a 256-lane `Q12` query vector (`scale = 4096`) for WebGPU dispatch.
+/// Encode a prompt into a 256-lane `Q12` query vector (`scale = 4096`) for WebGPU dispatch. (`R4.RatchetGen80`).
 #[wasm_bindgen]
 pub fn studio_encode_prompt_q12_query(prompt: &str) -> Vec<i32> {
+    debug_assert!(crate::lexlean_generated::r4_ratchet_gen_80::verify_ratchet_gen_80_admitted());
     #[cfg(not(target_arch = "wasm32"))]
     {
         glm_weights::encode_prompt_q12_256_query(prompt)
