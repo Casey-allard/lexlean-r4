@@ -944,8 +944,9 @@ pub fn get_traces(requested_trace_id: Option<&str>, limit: usize) -> Vec<Compact
     }
 }
 
-/// Create a representative bootstrap trace when no inference turns have completed yet.
+/// Create a representative bootstrap trace when no inference turns have completed yet. (`R4.RatchetGen84`).
 pub fn create_bootstrap_trace() -> CompactGllmTrace {
+    debug_assert!(crate::lexlean_generated::r4_ratchet_gen_84::verify_ratchet_gen_84_admitted());
     let mut intern_table = CanonicalInternTable::new();
     let trace_id = format!(
         "{:016x}{:016x}",
