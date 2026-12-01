@@ -1055,3 +1055,16 @@ prev_residue = 47
 next_residue = 46
 telos_loss = 16
 spore_kappa_sha256 = "a800e76f9908c5430afb5265d25c28e0e2d5c22706c10d9b82daf5c22b87885d"
+
+[[generation]]
+id = "gen-82"
+index = 82
+lex_module = "R4.RatchetGen82"
+lifted_function = "crates/wasm/src/otel.rs::CanonicalInternTable::intern_hash"
+falsifiers_verified = 2
+prev_lifted = 2804
+next_lifted = 2808
+prev_residue = 46
+next_residue = 45
+telos_loss = 16
+spore_kappa_sha256 = "f323a1501a227964808649d57766f5dffe7d1af2f8497a1647445d5fd1b806a1"

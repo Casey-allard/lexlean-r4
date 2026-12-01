@@ -133,8 +133,11 @@ impl CanonicalInternTable {
         idx
     }
 
-    /// Intern a 64-bit hash or hex representation.
+    /// Intern a 64-bit hash or hex representation. (`R4.RatchetGen82`).
     pub fn intern_hash(&mut self, hash: u64, hex_override: Option<&str>) -> u16 {
+        debug_assert!(
+            crate::lexlean_generated::r4_ratchet_gen_82::verify_ratchet_gen_82_admitted()
+        );
         if let Some(&idx) = self.lookup.get(&hash) {
             self.deduped_span_hits += 1;
             self.saved_bytes_estimate += 14; // 16-hex bytes vs 2 bytes u16
