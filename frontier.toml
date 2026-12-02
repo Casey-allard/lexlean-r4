@@ -6008,3 +6008,18 @@ lean = "LexLeanR4.FrontierTheorems.frontier_r4_f376_pointkey_resonance"
 statement = "Verify formal hypotheses from arXiv paper 2611.41901 (EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training)."
 prompt = "How does arXiv 2611.41901 (cs.AI) advance alignment and inference over envopt closed loop environment optimization?"
 target_reply = "Publication catalogtwosixoneonepfouroneninezeroone in csai demonstrates grounded mechanisms connecting envopt closed loop environment optimization agent post training data centric recursive self improvement rsi."
+
+[[claim]]
+id = "R4-F377"
+status = "proved"
+depends = ["R4-F03"]
+relation = "stem-reasoning"
+window = [
+    1,
+    8,
+]
+kappa = "r4:v1:manifold:stem-reasoning:thank-ustr:r12074:k=8"
+lean = "LexLeanR4.FrontierTheorems.frontier_r4_f377_reply_4gram_deduction"
+statement = "Verify causal four gram deduction over stems thank and ustr from manifold row 12074 without symbolic drift."
+prompt = "Why does causal four gram continuation preserve reasoning over thank and ustr?"
+target_reply = "Causal four gram continuation preserves reasoning over thank and ustr because each packed reply transition conditions on the canonical turn anchor occurrence counter and four preceding tokens to guarantee deterministic cycle free decoding across every step."

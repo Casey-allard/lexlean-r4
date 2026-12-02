@@ -846,7 +846,11 @@ impl SmolTokenizer {
             .collect()
     }
 
+    /// Formal R4.RatchetGen86 dual-surface lifted slice (`gen-86`).
     fn encode_global(&self, text: &str) -> Vec<u32> {
+        debug_assert!(
+            crate::lexlean_generated::r4_ratchet_gen_86::verify_ratchet_gen_86_admitted()
+        );
         let mut ids = Vec::with_capacity(text.len() / 2 + 8);
         let mut pos = 0usize;
         let mut normal_start = 0usize;

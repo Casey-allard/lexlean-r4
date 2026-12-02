@@ -2,11 +2,11 @@
   "domain": "uorust/function-kappa/1",
   "schema": "uorust/register/1",
   "summary": {
-    "total_functions": 3331,
-    "lifted": 2820,
+    "total_functions": 3334,
+    "lifted": 2824,
     "effect": 309,
     "foreign": 160,
-    "residue": 42
+    "residue": 41
   },
   "rows": [
     {
@@ -6036,6 +6036,13 @@
       "function": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_85_slice",
       "status": "lifted",
       "definition": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_85_slice",
+      "exact_divergence_free": true
+    },
+    {
+      "kappa": "f3c8d4e0dd09bf3df62e67b020b8c5551f8973615286816fd89a6c6549b093cd",
+      "function": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_86_slice",
+      "status": "lifted",
+      "definition": "crates/wasm/src/lexlean_generated.rs::admit_ratchet_gen_86_slice",
       "exact_divergence_free": true
     },
     {
@@ -16294,6 +16301,20 @@
       "exact_divergence_free": true
     },
     {
+      "kappa": "fde710a75277540c96060edb1c5641eb73cca431b46577fd2e9a404596ce400c",
+      "function": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_86_admitted",
+      "status": "lifted",
+      "definition": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_86_admitted",
+      "exact_divergence_free": true
+    },
+    {
+      "kappa": "bfca99eb89568123a2d663ffbd528b7415bc6e4af853b2703526d7b20e3f367b",
+      "function": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_86_zero_float_guard",
+      "status": "lifted",
+      "definition": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_86_zero_float_guard",
+      "exact_divergence_free": true
+    },
+    {
       "kappa": "378d2c9e1598764914820b1045a2061aa241de31d76dce317b735fe92bd1d2d5",
       "function": "crates/wasm/src/lexlean_generated.rs::verify_ratchet_gen_8_admitted",
       "status": "lifted",
@@ -20431,12 +20452,11 @@
       "exact_divergence_free": true
     },
     {
-      "kappa": "59ddb47095e48601b622da86cb06cafd26e3956fa184372a4d7a4976fa2dd962",
+      "kappa": "6ce750ef163c773b1c3d5c64cb150b5751b608c1a3eadd0a26995d57d5164ade",
       "function": "crates/wasm/src/r4_geometric_stack.rs::SmolTokenizer::encode_global",
-      "status": "residue",
-      "reason": "unlifted-pure-fn",
-      "detail": "pure function `crates/wasm/src/r4_geometric_stack.rs::SmolTokenizer::encode_global` pending formal .lex.tex lift",
-      "exact_divergence_free": false
+      "status": "lifted",
+      "definition": "R4.RatchetGen86",
+      "exact_divergence_free": true
     },
     {
       "kappa": "78e98bc35281d87c59ec06fc5d25b8eb49063af6eb0f7f7a5b6ae73ca8eda715",
