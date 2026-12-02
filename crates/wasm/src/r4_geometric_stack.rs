@@ -899,7 +899,11 @@ impl SmolTokenizer {
         String::from_utf8_lossy(&raw).into_owned()
     }
 
+    /// Formal R4.RatchetGen87 dual-surface lifted slice (`gen-87`).
     fn map_to_model_vocab(&self, global_ids: &[u32], model: &R4CompiledModel) -> Vec<u32> {
+        debug_assert!(
+            crate::lexlean_generated::r4_ratchet_gen_87::verify_ratchet_gen_87_admitted()
+        );
         if model.local_to_global.is_empty() {
             return global_ids.to_vec();
         }
