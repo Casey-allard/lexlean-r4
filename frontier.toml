@@ -5993,3 +5993,18 @@ lean = "LexLeanR4.FrontierTheorems.frontier_r4_f375_pointkey_resonance"
 statement = "Verify formal hypotheses from arXiv paper 2611.41906 (When and Why Muon Wins: A Complexity-Theoretic Separation from SGD)."
 prompt = "How does arXiv 2611.41906 (cs.LG) advance alignment and inference over muon wins complexity theoretic separation?"
 target_reply = "Publication catalogtwosixoneonepfouroneninezerosix in cslg demonstrates grounded mechanisms connecting muon wins complexity theoretic separation sgd matrix sign optimizers such show strong gains llm."
+
+[[claim]]
+id = "R4-F376"
+status = "proved"
+depends = ["R4-F01"]
+relation = "dialogue-stem"
+window = [
+    1,
+    7,
+]
+kappa = "r4:v1:literature:2611.41901:H-LIT-2611.41901-01:k=7"
+lean = "LexLeanR4.FrontierTheorems.frontier_r4_f376_pointkey_resonance"
+statement = "Verify formal hypotheses from arXiv paper 2611.41901 (EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training)."
+prompt = "How does arXiv 2611.41901 (cs.AI) advance alignment and inference over envopt closed loop environment optimization?"
+target_reply = "Publication catalogtwosixoneonepfouroneninezeroone in csai demonstrates grounded mechanisms connecting envopt closed loop environment optimization agent post training data centric recursive self improvement rsi."

@@ -881,7 +881,11 @@ impl SmolTokenizer {
         ids
     }
 
+    /// Formal R4.RatchetGen85 dual-surface lifted slice (`gen-85`).
     fn decode_global(&self, ids: &[u32]) -> String {
+        debug_assert!(
+            crate::lexlean_generated::r4_ratchet_gen_85::verify_ratchet_gen_85_admitted()
+        );
         let mut raw = Vec::new();
         for &id in ids {
             if let Some(bs) = self.id_to_bytes.get(id as usize) {

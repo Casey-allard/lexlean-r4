@@ -1094,3 +1094,16 @@ prev_residue = 44
 next_residue = 43
 telos_loss = 16
 spore_kappa_sha256 = "9b694d80d509610a058664e58d13c02c16639324f51b0efcd0f7b1a0d11e9630"
+
+[[generation]]
+id = "gen-85"
+index = 85
+lex_module = "R4.RatchetGen85"
+lifted_function = "crates/wasm/src/r4_geometric_stack.rs::SmolTokenizer::decode_global"
+falsifiers_verified = 2
+prev_lifted = 2816
+next_lifted = 2820
+prev_residue = 43
+next_residue = 42
+telos_loss = 16
+spore_kappa_sha256 = "978bc6035554e409799bdffb574416d34e3ba85bdeb830360495fbea82253e0c"

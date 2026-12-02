@@ -6,11 +6,11 @@
     "wasm_headroom_bytes": 2131702,
     "max_rust_file_lines": 9492,
     "max_js_file_lines": 8607,
-    "lifted_functions": 2816,
-    "residue_functions": 43,
-    "verified_lexlean_modules": 508,
-    "next_lifted_target": 2817,
-    "next_residue_target": 42
+    "lifted_functions": 2820,
+    "residue_functions": 42,
+    "verified_lexlean_modules": 510,
+    "next_lifted_target": 2821,
+    "next_residue_target": 41
   },
   "part_health": [
     {
@@ -40,7 +40,7 @@
     {
       "organ_id": "proofs",
       "vsm_system": "VSM-S3*",
-      "owned_file_count": 509,
+      "owned_file_count": 511,
       "max_file_lines": 1012,
       "heaviest_file": "xtask/src/mechanizer.rs",
       "health_score_permille": 1000
@@ -64,16 +64,16 @@
   ],
   "top_residue_blockers": [
     {
-      "file_path": "crates/wasm/src/r4_geometric_stack.rs",
-      "reason": "unlifted-pure-fn",
-      "function_count": 4,
-      "top_function": "crates/wasm/src/r4_geometric_stack.rs::SmolTokenizer::decode_global"
-    },
-    {
       "file_path": "crates/wasm/src/stitch_fabric.rs",
       "reason": "unlifted-pure-fn",
       "function_count": 4,
       "top_function": "crates/wasm/src/stitch_fabric.rs::assess_custody_health"
+    },
+    {
+      "file_path": "crates/wasm/src/r4_geometric_stack.rs",
+      "reason": "unlifted-pure-fn",
+      "function_count": 3,
+      "top_function": "crates/wasm/src/r4_geometric_stack.rs::SmolTokenizer::encode_global"
     },
     {
       "file_path": "crates/wasm/js/app/01_studio_chat_preview.js",
@@ -120,16 +120,16 @@
       "cited_authority": "R4.DualSurfaceRatchetEvolution",
       "ratchet_layer": "dual-surface-proof-and-app",
       "priority": "high",
-      "target_function": "crates/wasm/src/r4_geometric_stack.rs::SmolTokenizer::decode_global",
-      "current_value": "lifted=2816, residue=43",
-      "target_value": "lifted>=2817, residue<=42",
-      "summary": "Co-evolve constructive LexLean proof + application lift for `crates/wasm/src/r4_geometric_stack.rs::SmolTokenizer::decode_global`",
+      "target_function": "crates/wasm/src/r4_geometric_stack.rs::SmolTokenizer::encode_global",
+      "current_value": "lifted=2820, residue=42",
+      "target_value": "lifted>=2821, residue<=41",
+      "summary": "Co-evolve constructive LexLean proof + application lift for `crates/wasm/src/r4_geometric_stack.rs::SmolTokenizer::encode_global`",
       "concrete_actions": [
         "Synthesize constructive src/R4/RatchetGen<N>.lex.tex + Controls with CAP0005 per-root falsifier negation.",
-        "Wire formal LexLean predicate bridge on `crates/wasm/src/r4_geometric_stack.rs::SmolTokenizer::decode_global` and rebuild public/ Wasm + .holo.",
+        "Wire formal LexLean predicate bridge on `crates/wasm/src/r4_geometric_stack.rs::SmolTokenizer::encode_global` and rebuild public/ Wasm + .holo.",
         "Click min_lifted_functions UP and max_residue_functions DOWN in model/ratchet.toml."
       ],
-      "kappa_hex": "27366896a748fc5bcf33e50f6a445d2e41922f73edf4eb54970c5186f10f638b"
+      "kappa_hex": "57f3c3d09796671e9f3985f565b9f3c27b9dbe12ac6c285b52c642ea23159988"
     },
     {
       "proposal_id": "PROP-PROOF-FALSIFIER-02",
@@ -138,14 +138,14 @@
       "cited_authority": "R4.ObserverRefinementAgenda",
       "ratchet_layer": "lexlean-proof-frontier",
       "priority": "high",
-      "current_value": "verified_modules=508",
-      "target_value": "verified_modules>=510",
+      "current_value": "verified_modules=510",
+      "target_value": "verified_modules>=512",
       "summary": "Advance constructive zero-Classical.choice LexLean proof & CAP0005 falsifier count",
       "concrete_actions": [
         "Verify every zero-arg Bool verify* root fails when negated under CAP0005.",
         "Verify Lean 4.32.1 kernel proofs and append mechanized Rust module to lexlean_generated.rs."
       ],
-      "kappa_hex": "eb5317abab0a4ec4f9a6e541c8e9443bc01ce54f62bc8a89f998041f8a25c2cf"
+      "kappa_hex": "ae6970dcd811741afeaa1aba7dcc77ce5d71830363605dfb9ab47e92622c2ccf"
     },
     {
       "proposal_id": "PROP-MODULARITY-03",
@@ -178,5 +178,5 @@
       "kappa_hex": "6cc970b0e4c102a175e51ff5ea7ed2b4f795b28adc7ee40ac4f86a75a9dd119a"
     }
   ],
-  "agenda_kappa_hex": "8e35f69ea42b797dc9a149c1fb24371820d9a87d6bb2dec178f7f873249be96d"
+  "agenda_kappa_hex": "eb68a6e13ea47c3baff55ab1ca43cddf0b112402b6706fa20f8c649ca6b10091"
 }
